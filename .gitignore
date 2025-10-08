@@ -1,0 +1,7 @@
+# Dependency directories (these are huge and generated locally)
+node_modules
+client/node_modules
+server/node_modules
+
+# Environment variables (SECURITY RISK - never upload these)
+.env
