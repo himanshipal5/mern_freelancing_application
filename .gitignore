@@ -5,3 +5,9 @@ server/node_modules
 
 # Environment variables (SECURITY RISK - never upload these)
 .env
+# ... other lines ...
+
+# ... other lines ...
+
+# macOS files to ignore
+.DS_Store
